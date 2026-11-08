@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="send_clipboard">Send clipboard</string>
+    <string name="sent_to_mac">Sent to Mac</string>
+    <string name="send_to_mac_failed">Couldn’t send to Mac</string>
+    <string name="clipboard_empty">Clipboard is empty</string>
+    <string name="too_large">Too large to send</string>
+    <string name="unsupported_content">Can’t send this type of content</string>
+    <string name="app_name" translatable="false">DroidRift</string>
+    <string name="stopped">Stopped</string>
+    <string name="not_connected">Not connected</string>
+    <string name="sync">Sync</string>
+    <string name="mac">Mac</string>
+    <string name="pairing_hint_wrong_key">Scan the QR code from the DroidRift Mac app again.</string>
+    <string name="pairing_hint_unreachable">Make sure the DroidRift Mac app is listening on a network your phone can reach.</string>
+    <string name="pairing_hint">Choose “Show Pairing Info” from the DroidRift menu on your Mac, then scan the QR code or type the address and key.</string>
+    <string name="not_set">Not set</string>
+    <string name="edit_pairing">Edit pairing</string>
+    <string name="save_pairing">Save pairing</string>
+    <string name="address">Address</string>
+    <string name="address_error">Use the address and port, for example 192.168.1.2:47100</string>
+    <string name="invalid_qr_code">Not a DroidRift QR code</string>
+    <string name="scanner_failed">Couldn’t open the scanner</string>
+    <string name="scan_qr_code">Scan QR code</string>
+    <string name="key">Key</string>
+    <string name="key_error">Use the key shown in the DroidRift Mac app</string>
+    <string name="key_placeholder" translatable="false">XXXX-XXXX-XXXX-XXXX-XXXX</string>
+    <string name="display_over_other_apps">Display over other apps</string>
+    <string name="overlay_hint">Needed to read the clipboard in the background by opening an invisible window.</string>
+    <string name="allowed">Allowed</string>
+    <string name="not_allowed">Not allowed</string>
+    <string name="open_settings">Open settings</string>
+    <string name="log_access">Log access</string>
+    <string name="log_access_consent_hint">Choose “Allow one-time access” when Android asks. If it doesn’t ask, close DroidRift and open it again after a minute.</string>
+    <string name="log_access_hint">Needed to detect copies in other apps by reading system logs.</string>
+    <string name="run_adb_command">Run this command from a computer with adb:</string>
+    <string name="copy">Copy</string>
+    <string name="log_access_clip_label">Grant log access</string>
+    <string name="share">Share</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_hint">Needed to show sync status and errors.</string>
+    <string name="allow">Allow</string>
+    <string name="keep_active_when_unused">Keep active when unused</string>
+    <string name="keep_active_hint">Needed to keep sync running. Turn off “Pause app activity if unused”, “Manage app if unused” or “Remove permissions if app isn’t used”.</string>
+    <string name="enabled">Enabled</string>
+    <string name="disabled">Disabled</string>
+    <string name="connecting">Connecting</string>
+    <string name="connected">Connected</string>
+    <string name="connected_to">Connected to %1$s</string>
+    <string name="wrong_key">Key doesn’t match</string>
+    <string name="notification_channel">Clipboard sync</string>
+    <string name="problems_notification_channel">Sync problems</string>
+    <string name="invalid_address">Invalid address</string>
+    <string name="invalid_data">Unexpected data from Mac</string>
+    <string name="invalid_data_hint">Update DroidRift on your phone and Mac.</string>
+    <string name="clock_mismatch">Phone and Mac clocks don’t match</string>
+    <string name="clock_mismatch_hint">Turn on automatic date and time on your phone and Mac.</string>
+    <string name="timed_out">Mac didn’t respond</string>
+    <string name="unknown_host">Address not found</string>
+    <string name="unreachable">Couldn’t reach Mac</string>
+    <string name="status_overlay_not_allowed">Display over other apps not allowed</string>
+    <string name="status_log_access_not_allowed">Log access not allowed</string>
+    <string name="status_one_time_access_needed">One-time log access needed</string>
+    <string name="one_time_access_needed">One-time access needed</string>
+    <string name="send_to_mac">Send to Mac</string>
+</resources>

@@ -1,0 +1,32 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ (Unavailable)" : {},
+    "Address" : {},
+    "Cancel" : {},
+    "Choose a network in the DroidRift menu." : {},
+    "Connected Devices" : {},
+    "Connected devices will disconnect and need the new key to pair again." : {},
+    "Couldn’t Send Clipboard" : {},
+    "DroidRift" : {},
+    "Key" : {},
+    "Keychain Access Denied" : {},
+    "Network" : {},
+    "No Devices Connected" : {},
+    "None" : {},
+    "Not Listening" : {},
+    "Open at Login" : {},
+    "Pairing Info" : {},
+    "Quit DroidRift" : {},
+    "Reset" : {},
+    "Reset Pairing?" : {},
+    "Reset Pairing…" : {},
+    "Scan with the DroidRift Android app, or type the address and key." : {},
+    "Send Clipboard" : {},
+    "Show Pairing Info" : {},
+    "The clipboard is empty." : {},
+    "The clipboard is larger than 20 MB." : {},
+    "Try Again" : {}
+  },
+  "version" : "1.0"
+}

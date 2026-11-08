@@ -1,0 +1,16 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+DerivedData/
+xcuserdata/
+.DS_Store
+*.xcuserstate
+
+# Generated icons
+macos/DroidRift/AppIcon.icon/Assets/
+macos/DroidRift/Assets.xcassets/MenuBarIcon.imageset/MenuBarIcon.svg
+macos/DroidRift/Assets.xcassets/MenuBarIconOff.imageset/MenuBarIconOff.svg
