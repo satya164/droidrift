@@ -13,8 +13,27 @@ android {
         applicationId = "org.satya164.droidrift"
         minSdk = 33
         targetSdk = 37
-        versionCode = 1
+        versionCode = System.getenv("BUILD_NUMBER")?.toInt() ?: 1
         versionName = "1.0"
+    }
+
+    signingConfigs {
+        val keystore = System.getenv("ANDROID_KEYSTORE_FILE")
+
+        if (keystore != null) {
+            create("release") {
+                storeFile = file(keystore)
+                storePassword = System.getenv("ANDROID_KEYSTORE_PASSWORD")
+                keyAlias = "droidrift"
+                keyPassword = storePassword
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.findByName("release")
+        }
     }
 
     buildFeatures {
